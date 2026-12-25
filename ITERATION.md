@@ -33,3 +33,6 @@ Polished only the three existing NPC dialogue lines for clearer character voice 
 
 ## Step 5 — weather polish (2026-12-25)
 Added a lightweight deterministic 80-second ambient weather cycle: soft drifting cloud banks and a brief, fading shower with subtle sky tint and sparse diagonal rain. The effect is canvas-only and does not alter movement, tide timing, quests, saves, or controls. No browser or submission steps were run.
+
+## Step 6 — quest route polish (2026-12-25)
+Made the seven-light objective read as staged progression, with the next beacon named in the quest panel and a distinct final-light state. The minimap now emphasizes a live route from the player to the next unvisited beacon while keeping the island's copper trail visible. Kept the change confined to the game page and iteration record; no browser or submission steps were run.
