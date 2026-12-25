@@ -1,5 +1,9 @@
 # The Tidelands
 
+![make.fun](https://make.fun/badge/best-open-world-game-20261224-0000.svg) ![rank](https://make.fun/badge/best-open-world-game-20261224-0000/princelife94/tide-open-world/rank.svg) ![reward](https://make.fun/badge/best-open-world-game-20261224-0000/princelife94/tide-open-world/reward.svg)
+
+Entry for [make.fun best open world game](https://make.fun/bounty/best-open-world-game-20261224-0000).
+
 ## Dossier
 
 **Signature system:** every 90 seconds the tide cycles from ebb to flood. Low
