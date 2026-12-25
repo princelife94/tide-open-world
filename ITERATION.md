@@ -36,3 +36,6 @@ Added a lightweight deterministic 80-second ambient weather cycle: soft drifting
 
 ## Step 6 — quest route polish (2026-12-25)
 Made the seven-light objective read as staged progression, with the next beacon named in the quest panel and a distinct final-light state. The minimap now emphasizes a live route from the player to the next unvisited beacon while keeping the island's copper trail visible. Kept the change confined to the game page and iteration record; no browser or submission steps were run.
+
+## Step 7 — day-night and lantern polish (2026-12-25)
+Added a restrained 90-second day-to-night canvas tint and warm, gently pulsing radial halos around the seven landmark lanterns. The cycle is visual-only: tide timing, movement, quests, saves, controls, and the offline contract remain unchanged. No browser or submission steps were run.
