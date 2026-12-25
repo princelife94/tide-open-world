@@ -27,3 +27,6 @@ playtest 首跑抓到 3 个真问题并已修测试脚本：本地服务器 head
 
 ## Step 3 — judge polish (2026-12-24)
 Kept the existing playtest PASS and did not launch a browser. Increased deterministic island props with clustered tree canopies, shoreline stones, grass blades, and small flower patches; layered animated water with denser highlights and shadow ripples; enlarged the player silhouette and added a cast shadow. Added facade bands, windows, doors, and small site shadows to landmarks. HUD hint now avoids the controls and journal on narrow screens. Mechanics, landmark positions, collision, storage, and test hooks remain unchanged. Judge pass: the identified density, character-scale, landmark-detail, and HUD-overlap concerns are addressed. Browser screenshot retest remains intentionally unrun per request.
+
+## Step 4 — NPC dialogue polish (2026-12-25)
+Polished only the three existing NPC dialogue lines for clearer character voice and stronger ties to the copper trail, bell, lights, and moon shells. No mechanics, visuals, or browser/submit steps changed or ran.

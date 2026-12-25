@@ -46,9 +46,9 @@ const places=[
  {name:'The Far Beacon',x:2060,y:490,type:'beacon',color:'#ffdaa0',line:'A new light answers from the far point.'}
 ];
 const npcs=[
- {name:'Mara the Cartographer',x:1010,y:910,color:'#d98668',line:'The copper trail bends east when the tide begins to breathe.'},
- {name:'Old Fen',x:1450,y:560,color:'#8c9f76',line:'I keep the bell rope dry. You keep the lights awake.'},
- {name:'Pip of Mossmarket',x:700,y:850,color:'#c6a05f',line:'The moon shells hum when the drowned road is near.'}
+ {name:'Mara the Cartographer',x:1010,y:910,color:'#d98668',line:'Follow the copper trail east; it knows the shore better than I do.'},
+ {name:'Old Fen',x:1450,y:560,color:'#8c9f76',line:'I keep the bell rope dry. You wake the lights; we’ll hear the coast answer.'},
+ {name:'Pip of Mossmarket',x:700,y:850,color:'#c6a05f',line:'Moon shells sing softest where the drowned road sleeps.'}
 ];
 const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 function resize(){dpr=Math.min(devicePixelRatio||1,2);cw=innerWidth;ch=innerHeight;canvas.width=cw*dpr;canvas.height=ch*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)}addEventListener('resize',resize);resize();
