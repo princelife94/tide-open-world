@@ -39,3 +39,6 @@ Made the seven-light objective read as staged progression, with the next beacon 
 
 ## Step 7 — day-night and lantern polish (2026-12-25)
 Added a restrained 90-second day-to-night canvas tint and warm, gently pulsing radial halos around the seven landmark lanterns. The cycle is visual-only: tide timing, movement, quests, saves, controls, and the offline contract remain unchanged. No browser or submission steps were run.
+
+## Step 8 — save/load and victory polish (2026-12-25)
+Made the opening card identify an existing autosave and show its saved light/shell totals, while hardening restored coordinates and landmark data against malformed values. Completing the seventh light now opens a dedicated coast-restored card with a return-to-coast action, while the world remains available to explore. Kept the focused game-page edit under 5 KB; no browser or submission steps were run.
