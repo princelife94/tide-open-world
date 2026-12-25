@@ -30,3 +30,6 @@ Kept the existing playtest PASS and did not launch a browser. Increased determin
 
 ## Step 4 — NPC dialogue polish (2026-12-25)
 Polished only the three existing NPC dialogue lines for clearer character voice and stronger ties to the copper trail, bell, lights, and moon shells. No mechanics, visuals, or browser/submit steps changed or ran.
+
+## Step 5 — weather polish (2026-12-25)
+Added a lightweight deterministic 80-second ambient weather cycle: soft drifting cloud banks and a brief, fading shower with subtle sky tint and sparse diagonal rain. The effect is canvas-only and does not alter movement, tide timing, quests, saves, or controls. No browser or submission steps were run.
