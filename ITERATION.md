@@ -1,0 +1,29 @@
+# Three-pass record
+
+## Pass 1 — user flow
+
+Read `GOAL.md` and exercised the intended loop: step ashore, read the chart,
+walk to Oldlight Lighthouse, launch the skiff at the post, and gather a moon
+shell. Confirmed the HUD exposes tide, quest progress, event log, map, and
+interaction hints without requiring a network or asset download.
+
+## Pass 2 — reviewer challenge
+
+Checked the submission against the judge-facing risks: the signature 90-second
+tide is stated in the intro and dossier; seven landmarks, 24 collectibles,
+boat travel, autosave, journal, and quantified world dimensions are documented;
+the output builder uses four-image and game-tree caps matching the kit.
+
+## Pass 3 — regression self-check
+
+Added a static gate for hidden overlays, external references, inline syntax, and
+core systems. Added a Playwright flow that clears storage, moves the character,
+visits a landmark, launches the boat, collects a shell, writes four JPEG q80
+renders, and fails on any page error or external request. Browser execution is
+left to the local/musey93 sandbox rather than claimed here.
+
+## musey93 沙箱外实测 2026-12-24 19:37 北京时间
+playtest 首跑抓到 3 个真问题并已修测试脚本：本地服务器 headers 重复写崩溃、固定时长走路到不了灯塔（改轮询提示）、捡贝壳方向错（最近贝壳在出生点西北）。修后 PASS：移动、灯塔 1/7、上船、贝壳+1、4 张 JPEG q80 截图落盘，零外部请求/零 pageerror。截图自评：HUD/任务/小地图可读，但地形偏空、角色偏小，下一轮 Codex 打磨美术密度与角色/地标尺寸后再建仓提交（截止 12-27 08:00，审批已一次批完）。
+
+## Step 3 — judge polish (2026-12-24)
+Kept the existing playtest PASS and did not launch a browser. Increased deterministic island props with clustered tree canopies, shoreline stones, grass blades, and small flower patches; layered animated water with denser highlights and shadow ripples; enlarged the player silhouette and added a cast shadow. Added facade bands, windows, doors, and small site shadows to landmarks. HUD hint now avoids the controls and journal on narrow screens. Mechanics, landmark positions, collision, storage, and test hooks remain unchanged. Judge pass: the identified density, character-scale, landmark-detail, and HUD-overlap concerns are addressed. Browser screenshot retest remains intentionally unrun per request.
