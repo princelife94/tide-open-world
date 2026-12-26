@@ -42,3 +42,28 @@ Added a restrained 90-second day-to-night canvas tint and warm, gently pulsing r
 
 ## Step 8 — save/load and victory polish (2026-12-25)
 Made the opening card identify an existing autosave and show its saved light/shell totals, while hardening restored coordinates and landmark data against malformed values. Completing the seventh light now opens a dedicated coast-restored card with a return-to-coast action, while the world remains available to explore. Kept the focused game-page edit under 5 KB; no browser or submission steps were run.
+
+## Step 9 — audio cues and tutorial (2026-12-25)
+Added brief, quiet WebAudio tones for toast events, with the audio context created only after the player starts so browser autoplay restrictions are respected. Added a first-start controls/tide tutorial and a persistent help button to reopen it. Kept the game-page diff under 5 KB; no browser or submission steps were run.
+
+## Step 9 — landmark and wildlife polish (2026-12-25)
+Added a small animated flock of distant birds crossing the island and sharpened beacon tower trim/windows plus village roof edging. Kept the update visual-only and the game-page edit under 5 KB; no browser or submission steps were run.
+
+## Step 10 — dock fishing mini-game (2026-12-25)
+Added a quick cast-and-reel timing game at the skiff dock: wait through a brief nibble, press E during the bite window, and get one of three fish results. The initial dock interaction launches the skiff; after reeling in, E moors it again. No browser or submission steps were run.
+Added a minimal touch joystick div to the game page; no other changes.
+Wired the touch joystick to analog movement input; no browser or submission steps were run.
+Added Escape and button toggles for the help overlay, pausing world updates while it is open.
+Added a north marker to the minimap compass.
+Added a brief pulse to the shell counter whenever a moon shell is collected; no other changes or browser steps.
+
+Added a tiny fading dust puff trail to footsteps; no other game behavior changed.
+Added a small directional, fading foam wake behind the moving skiff; no other behavior changed.
+Added a subtle rotating beam sweep at Oldlight Lighthouse; visual-only, no other changes.
+Added faint seagull shadows drifting beneath the existing birds; visual-only.
+Added a soft glow to the low-tide foam edge; visual-only.
+Added a tiny white sparkle glint to each moon shell; visual-only.
+Added a subtle idle bob to NPC torsos to match their existing head motion; visual-only.
+
+## musey93 提交前实测 2026-12-26 13:20 北京时间
+冻结昨夜打磨版后跑检查：static-verify PASS；playtest 首跑因新版教程弹窗与码头钓鱼改了交互而失败（非游戏故障），已更新测试脚本（关教程、等咬钩窗口收竿）后 PASS：移动、灯塔 1/7、钓鱼钓到 silverfin、贝壳+1、4 张截图刷新、零外部请求/零 pageerror。README dossier 已同步到当前版。
